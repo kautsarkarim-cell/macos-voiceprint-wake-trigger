@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Biometric Voiceprint, User Config, & Logs (NEVER commit)
+data/
+logs/
+config.json
+keywords.txt
+*.npz
+*.wav
+*.mp3
+*.log
+
+# Downloaded ONNX Models & Compiled Binaries
+models/
+bin/
+build/
+*.app/
+*.onnx
+*.tar.bz2
+*.part
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/

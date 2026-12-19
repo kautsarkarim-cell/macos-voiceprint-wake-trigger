@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macos-voiceprint-wake-trigger"
+version = "1.0.0"
+description = "100% offline macOS wake-word daemon with local ONNX speaker voiceprint lock (NVIDIA NeMo TitaNet-Small) and native Swift Accessibility/Menu Bar integration."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.13"
+keywords = ["macos", "wake-word", "speaker-verification", "voiceprint", "onnx", "sherpa-onnx", "openwakeword", "swift", "local-ai", "privacy"]
+dependencies = [
+    "numpy>=1.26,<2.3",
+    "onnxruntime>=1.19",
+    "openwakeword>=0.6.0",
+    "sherpa-onnx>=1.10.30",
+    "sounddevice>=0.5.0",
+    "scipy>=1.13",
+    "requests>=2.31",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+demo = [
+    "numpy>=1.26,<2.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
