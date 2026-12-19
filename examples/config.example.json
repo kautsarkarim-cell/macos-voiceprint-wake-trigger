@@ -1,0 +1,17 @@
+{
+  "wake_threshold": 0.18,
+  "voice_threshold": 0.45,
+  "mic_gain": 2.5,
+  "cooldown_seconds": 6.0,
+  "buffer_seconds": 3.0,
+  "verify_window_seconds": 2.5,
+  "trigger_mode": "shortcut",
+  "shortcut_name": "Run Assistant",
+  "target_app_name": "Notes",
+  "target_app_path": "/System/Applications/Notes.app",
+  "target_button_match": "Start Voice",
+  "target_chat": "",
+  "sound_feedback": true,
+  "input_device": null,
+  "require_voiceprint": true
+}
